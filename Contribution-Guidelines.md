@@ -48,29 +48,30 @@ Also, setting you as a [github's repo owner](https://help.github.com/articles/in
 Creating a New Release (for repo owners)
 ---
 
-1. Make sure the changes are merged to the `master` branch, then tag your current commit:
+Merged the pull request to master
 
 ```
 git checkout master
-git fetch
-git merge --no-ff 0.0.1
+git merge --no-ff crash_fix_issue_1
 ```
 
 Use your favourite editor, update the *version number* and make necessary changes to the CSStickyHeaderFlowLayout.podspec
 ![](https://cl.ly/3D3d2y0K1Y3j/podspec_csstickyheaderflowlayout.png)
 
+And also necessary changes to README.md
 
-Commit Change
+Commit the changes
 ```
-git commit -m "Update podspec to version 0.0.1"
+git add .
+git commit -m "Update podspec to version 0.0.2"
 ```
 
 Tag your commit
 ```
-git tag -a 0.0.1 -m "Merged fixes for #1 and #2"
+git tag -a 0.0.2 -m "Merged fixes for #1 and #2"
 ```
 
-2. Push commit and tag to master
+Push commit and tag to master
 
 ```
 git push origin master -u --tags
