@@ -28,6 +28,8 @@ Submitting Pull Request
 git push origin -u crash_fix_issue_1
 ```
 
+2. Creating a [pull request](https://help.github.com/articles/creating-a-pull-request/)
+
 ---
 
 Becoming Repo Owner to create a new release
@@ -51,7 +53,7 @@ Creating a New Release (for repo owners)
 ```
 git checkout master
 git fetch
-git merge --no-ff 0.2.11
+git merge --no-ff 0.0.1
 ```
 
 Use your favourite editor, update the *version number* and make necessary changes to the CSStickyHeaderFlowLayout.podspec
@@ -60,23 +62,21 @@ Use your favourite editor, update the *version number* and make necessary change
 
 Commit Change
 ```
-git commit -m "Update podspec to version 0.2.11"
+git commit -m "Update podspec to version 0.0.1"
 ```
 
 Tag your commit
 ```
-git tag -a 0.2.11 -m "Descriptive Commit Message"
+git tag -a 0.0.1 -m "Merged fixes for #1 and #2"
 ```
 
-2. Push to master
+2. Push commit and tag to master
 
 ```
-git push origin master -u
+git push origin master -u --tags
 ```
 
-Pushing to CocoaPods 
+[Pushing to CocoaPods](https://guides.cocoapods.org/making/getting-setup-with-trunk.html#deploying-a-library)
 ```
-pod trunk release 0.2.11
+pod trunk push CSStickyHeaderFlowLayout.podspec
 ```
-
-
