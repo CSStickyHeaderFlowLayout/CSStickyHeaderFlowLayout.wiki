@@ -1,1 +1,0 @@
-Hi, my github username is @Calvin-Huang, cocoapods email is calvin.peak@capslock.tw
